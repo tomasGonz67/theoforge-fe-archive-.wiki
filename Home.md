@@ -6,8 +6,7 @@ Use the sidebar to navigate through the documentation.
 ## 📌 Table of Contents
 - [Overview](https://github.com/tomasGonz67/theoforge/wiki/Overview)
 - [Setup & Installation](https://github.com/tomasGonz67/theoforge/wiki/Setup-&-Installation)
-- [Development Workflow](https://github.com/tomasGonz67/theoforge/wiki/Development-Workflow)
-- [API Documentation](https://github.com/tomasGonz67/theoforge/wiki/API-Documentation)
+- [Development Workflow](https://github.com/tomasGonz67/theoforge/wiki/Development-Workflow))
 - [Contributing Guide](https://github.com/tomasGonz67/theoforge/wiki/Contributing-Guide)
 
 ---
