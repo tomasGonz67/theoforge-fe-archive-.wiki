@@ -3,9 +3,13 @@
 We welcome contributions! Please follow these guidelines.
 
 ## 📌 How to Contribute
-1. **Clone the repository**  
-2. **Create a feature branch** (`feature/new-feature`)  
-3. **Submit a pull request** with details  
+1. **Fork the repository**  
+2. **Create a feature branch from `development`**  
+   ```sh
+   git checkout -b feature/my-new-feature development
+3. Work on your changes and commit regularly
+4. Push your branch and submit a pull request (PR) to development
+
 
 ## ✅ Contribution Guidelines
 - Ensure your changes align with the project's goals and structure.  
