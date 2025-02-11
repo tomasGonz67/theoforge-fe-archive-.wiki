@@ -4,7 +4,6 @@
 Ensure you have the following installed:
 - [Node.js](https://nodejs.org/)
 - [Docker](https://www.docker.com/) (If applicable)
-- [Database Software] (MySQL/PostgreSQL)
 
 ## 💻 Local Setup
 ```sh
